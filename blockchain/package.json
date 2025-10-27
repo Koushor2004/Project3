@@ -1,0 +1,17 @@
+{
+  "name": "idchainx-blockchain",
+  "version": "1.0.0",
+  "description": "Blockchain contracts for IDChainX",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "compile": "npx hardhat compile",
+    "deploy": "npx hardhat run scripts/deploy.js --network localhost",
+    "node": "npx hardhat node",
+    "test": "npx hardhat test"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^3.0.0",
+    "dotenv": "^16.6.1"
+  }
+}
